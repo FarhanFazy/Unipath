@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programs — UniPath SL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand"><i class="fa-solid fa-graduation-cap"></i> UniPath SL</div>
+  <nav class="main-nav">
+    <a href="../index.html">Home</a>
+    <a href="zscore.html">Z-score predictor</a>
+    <a href="programs.html" class="active">Programs</a>
+    <a href="counselor.html">AI counselor</a>
+    <a href="aptitude.html">Aptitude tracker</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<div class="page-wrap">
+  <div style="padding-top: 40px;">
+    <h1 class="section-title">University &amp; program explorer</h1>
+    <p class="section-sub">Browse programs by academic stream.</p>
+  </div>
+
+  <div class="card">
+    <label for="stream-filter">Filter by stream</label>
+    <select id="stream-filter">
+      <option value="">All streams</option>
+    </select>
+  </div>
+
+  <div class="card-grid" id="programs-grid" style="margin-top: 24px;"></div>
+</div>
+
+<footer class="site-footer">UniPath SL — built for Sri Lankan A/L students. Not affiliated with the UGC.</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/programs.js"></script>
+</body>
+</html>

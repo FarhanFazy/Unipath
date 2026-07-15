@@ -1,0 +1,74 @@
+{
+  "districts": [
+    "Colombo", "Gampaha", "Kalutara", "Kandy", "Matale", "Nuwara Eliya",
+    "Galle", "Matara", "Hambantota", "Jaffna", "Kilinochchi", "Mannar",
+    "Vavuniya", "Mullaitivu", "Batticaloa", "Ampara", "Trincomalee",
+    "Kurunegala", "Puttalam", "Anuradhapura", "Polonnaruwa", "Badulla",
+    "Monaragala", "Ratnapura", "Kegalle"
+  ],
+  "streams": [
+    "Physical Science",
+    "Biological Science",
+    "Commerce",
+    "Arts",
+    "Engineering Technology",
+    "Biosystems Technology"
+  ],
+  "quota_types": ["all_island_merit", "district_merit", "underprivileged"],
+  "programs": [
+    {
+      "id": "P001",
+      "university": "University of Colombo",
+      "program_name": "BSc in Computer Science",
+      "eligible_streams": ["Physical Science"],
+      "faculty": "Science"
+    },
+    {
+      "id": "P002",
+      "university": "University of Moratuwa",
+      "program_name": "BSc Engineering",
+      "eligible_streams": ["Physical Science"],
+      "faculty": "Engineering"
+    },
+    {
+      "id": "P003",
+      "university": "University of Peradeniya",
+      "program_name": "MBBS",
+      "eligible_streams": ["Biological Science"],
+      "faculty": "Medicine"
+    },
+    {
+      "id": "P004",
+      "university": "University of Sri Jayewardenepura",
+      "program_name": "BSc in Business Administration",
+      "eligible_streams": ["Commerce"],
+      "faculty": "Management Studies"
+    },
+    {
+      "id": "P005",
+      "university": "University of Kelaniya",
+      "program_name": "BA in Mass Communication",
+      "eligible_streams": ["Arts"],
+      "faculty": "Social Sciences"
+    },
+    {
+      "id": "P006",
+      "university": "University of Ruhuna",
+      "program_name": "BTech in Engineering Technology",
+      "eligible_streams": ["Engineering Technology"],
+      "faculty": "Technology"
+    }
+  ],
+  "cutoff_history": [
+    { "program_id": "P001", "year": 2025, "district": "Colombo", "quota_type": "all_island_merit", "zscore_cutoff": 1.8123 },
+    { "program_id": "P001", "year": 2025, "district": "Anuradhapura", "quota_type": "district_merit", "zscore_cutoff": 1.5210 },
+    { "program_id": "P002", "year": 2025, "district": "Colombo", "quota_type": "all_island_merit", "zscore_cutoff": 1.9002 },
+    { "program_id": "P002", "year": 2025, "district": "Anuradhapura", "quota_type": "district_merit", "zscore_cutoff": 1.6120 },
+    { "program_id": "P003", "year": 2025, "district": "Colombo", "quota_type": "all_island_merit", "zscore_cutoff": 2.0210 },
+    { "program_id": "P003", "year": 2025, "district": "Anuradhapura", "quota_type": "district_merit", "zscore_cutoff": 1.7501 },
+    { "program_id": "P004", "year": 2025, "district": "Colombo", "quota_type": "all_island_merit", "zscore_cutoff": 1.4022 },
+    { "program_id": "P005", "year": 2025, "district": "Colombo", "quota_type": "all_island_merit", "zscore_cutoff": 1.2011 },
+    { "program_id": "P006", "year": 2025, "district": "Anuradhapura", "quota_type": "district_merit", "zscore_cutoff": 1.1005 }
+  ],
+  "_note": "This is placeholder sample data for development only. Replace with official UGC cut-off figures before using this for real student guidance."
+}

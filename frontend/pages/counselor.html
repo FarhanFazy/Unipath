@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI counselor — UniPath SL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand"><i class="fa-solid fa-graduation-cap"></i> UniPath SL</div>
+  <nav class="main-nav">
+    <a href="../index.html">Home</a>
+    <a href="zscore.html">Z-score predictor</a>
+    <a href="programs.html">Programs</a>
+    <a href="counselor.html" class="active">AI counselor</a>
+    <a href="aptitude.html">Aptitude tracker</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<div class="page-wrap">
+  <div style="padding-top: 40px;">
+    <h1 class="section-title">AI admissions counselor</h1>
+    <p class="section-sub">Ask about Z-scores, quotas, or program options in plain language.</p>
+  </div>
+
+  <div class="card">
+    <div class="chat-window" id="chat-window">
+      <div class="chat-msg assistant">Hi! I'm your UniPath SL counselor. Ask me anything about Z-scores, quota categories, or which programs might fit your stream and district.</div>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Type your question...">
+      <button class="btn btn-primary" id="chat-send"><i class="fa-solid fa-paper-plane"></i></button>
+    </div>
+    <p class="disclaimer">Powered by the Claude API via the UniPath SL backend. Responses are guidance, not official admissions decisions.</p>
+  </div>
+</div>
+
+<footer class="site-footer">UniPath SL — built for Sri Lankan A/L students. Not affiliated with the UGC.</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/counselor.js"></script>
+</body>
+</html>

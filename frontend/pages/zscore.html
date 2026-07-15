@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z-score predictor — UniPath SL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand"><i class="fa-solid fa-graduation-cap"></i> UniPath SL</div>
+  <nav class="main-nav">
+    <a href="../index.html">Home</a>
+    <a href="zscore.html" class="active">Z-score predictor</a>
+    <a href="programs.html">Programs</a>
+    <a href="counselor.html">AI counselor</a>
+    <a href="aptitude.html">Aptitude tracker</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<div class="page-wrap">
+  <div style="padding-top: 40px;">
+    <h1 class="section-title">Z-score predictor</h1>
+    <p class="section-sub">Enter your marks, stream, and district to see an estimated Z-score and which programs it would clear.</p>
+  </div>
+
+  <div class="card">
+    <label for="stream">Academic stream</label>
+    <select id="stream"></select>
+
+    <label for="district">District</label>
+    <select id="district"></select>
+
+    <div class="form-row">
+      <div>
+        <label for="subject1-name">Subject 1</label>
+        <input type="text" id="subject1-name" placeholder="e.g. Combined Maths">
+      </div>
+      <div>
+        <label for="subject1-mark">Mark (0-100)</label>
+        <input type="number" id="subject1-mark" min="0" max="100" placeholder="78">
+      </div>
+    </div>
+    <div class="form-row">
+      <div>
+        <label for="subject2-name">Subject 2</label>
+        <input type="text" id="subject2-name" placeholder="e.g. Physics">
+      </div>
+      <div>
+        <label for="subject2-mark">Mark (0-100)</label>
+        <input type="number" id="subject2-mark" min="0" max="100" placeholder="82">
+      </div>
+    </div>
+    <div class="form-row">
+      <div>
+        <label for="subject3-name">Subject 3</label>
+        <input type="text" id="subject3-name" placeholder="e.g. Chemistry">
+      </div>
+      <div>
+        <label for="subject3-mark">Mark (0-100)</label>
+        <input type="number" id="subject3-mark" min="0" max="100" placeholder="75">
+      </div>
+    </div>
+
+    <button class="btn btn-primary btn-block" id="predict-btn"><i class="fa-solid fa-calculator"></i> Predict my Z-score</button>
+    <p class="disclaimer">This is an approximate estimate for planning purposes only — not an official UGC Z-score.</p>
+  </div>
+
+  <div class="card" id="results-card" style="display:none; margin-top: 20px;">
+    <h2 class="section-title">Your results</h2>
+    <p id="zscore-summary"></p>
+    <table>
+      <thead>
+        <tr><th>University</th><th>Program</th><th>Quota</th><th>Cut-off</th><th>Status</th></tr>
+      </thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </div>
+</div>
+
+<footer class="site-footer">UniPath SL — built for Sri Lankan A/L students. Not affiliated with the UGC.</footer>
+
+<script src="../js/api.js"></script>
+<script src="../js/zscore.js"></script>
+</body>
+</html>

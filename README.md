@@ -1,2 +1,0 @@
-# Unipath
-University Course Selection 
